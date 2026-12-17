@@ -1,2 +1,2 @@
 # clinic-system
-Clinic appointment managment system
+Clinic appointment management system
