@@ -17,33 +17,33 @@
         </div>
     </nav>
 
-    <section class="page">
-        <h1>Book an Appointment</h1>
-        <form class="form">
-            <label>Your Name</label>
-            <input type="text" placeholder="Full name">
+   <section class="page">
+    <h1>Book an Appointment</h1>
+    <form class="form" id="bookForm">
+        <label>Your Name</label>
+        <input type="text" id="name" placeholder="Full name">
 
-            <label>Phone</label>
-            <input type="tel" placeholder="07XXXXXXXX">
+        <label>Phone</label>
+        <input type="tel" id="phone" placeholder="07XXXXXXXX">
 
-            <label>Doctor</label>
-            <select>
-                <option>Dr.Ammar odat- Public Health Specialist</option>
-                <option>Dr.Omar odat- Dentist</option>
-            </select>
+        <label>Doctor</label>
+        <select id="doctor">
+            <option>Dr. Khaled - Cardiologist</option>
+            <option>Dr. Rana - Pediatrician</option>
+        </select>
 
-            <label>Date</label>
-            <input type="date">
+        <label>Date</label>
+        <input type="date" id="date">
 
-            <label>Time</label>
-            <input type="time">
+        <label>Time</label>
+        <input type="time" id="time">
 
-            <button type="submit" class="btn">Confirm Booking</button>
-        </form>
-    </section>
-
+        <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+</section>
     <footer>
         <p>&copy; 2026 Clinic System</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
